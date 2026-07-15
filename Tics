@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educadora de Inglés | Clases Personalizadas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">English</div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre">Sobre mí</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#portafolio">Portafolio</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN HERO -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Domina el Inglés<br>con Confianza</h1>
+                <p>Clases personalizadas diseñadas para tu nivel y objetivos. Aprende de forma práctica y efectiva.</p>
+                <div class="hero-cta">
+                    <a href="#contacto" class="btn btn-primary">Agendar Consulta Gratis</a>
+                    <a href="#sobre" class="btn btn-secondary">Conocer más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE MÍ -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2>Sobre mí</h2>
+                    <p>Soy una educadora de inglés con más de 8 años de experiencia enseñando a estudiantes de todas las edades y niveles. Mi metodología se basa en la conversación práctica, la comprensión contextual y el aprendizaje adaptado a tus necesidades específicas.</p>
+                    <p>Creo que el inglés no es solo un idioma, es una puerta a nuevas oportunidades. Mi objetivo es hacerte sentir cómodo y confiado al hablar inglés en cualquier situación.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Estudiantes</p>
+                        </div>
+                        <div class="stat">
+                            <h3>95%</h3>
+                            <p>Satisfacción</p>
+                        </div>
+                        <div class="stat">
+                            <h3>8+</h3>
+                            <p>Años Exp.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SERVICIOS -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mis Servicios</h2>
+                <p>Opciones diseñadas para diferentes necesidades y objetivos</p>
+            </div>
+            <div class="services-grid">
+                <!-- Tarjeta 1 -->
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Clases Particulares</h3>
+                    <p>Clases uno a uno adaptadas a tu ritmo y objetivos específicos. Ideal para mejorar conversación, gramática o preparar exámenes.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Horarios flexibles</li>
+                        <li><i class="fas fa-check"></i> Materiales personalizados</li>
+                        <li><i class="fas fa-check"></i> Seguimiento continuo</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline">Más información</a>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Preparación de Exámenes</h3>
+                    <p>Prepárate para IELTS, TOEFL, Cambridge o cualquier examen de inglés con estrategias probadas y práctica intensiva.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Simulacros reales</li>
+                        <li><i class="fas fa-check"></i> Análisis de errores</li>
+                        <li><i class="fas fa-check"></i> Certificación garantizada</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline">Más información</a>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Inglés Empresarial</h3>
+                    <p>Mejora tu inglés profesional para entrevistas, presentaciones, negociaciones y comunicación en el trabajo.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Vocabulario técnico</li>
+                        <li><i class="fas fa-check"></i> Presentaciones efectivas</li>
+                        <li><i class="fas fa-check"></i> Confianza en reuniones</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline">Más información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PORTAFOLIO -->
+    <section id="portafolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Portafolio de Éxito</h2>
+                <p>Historias de estudiantes que alcanzaron sus objetivos</p>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Caso 1 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>María - TOEFL 105/120</h3>
+                        <p>Preparación intensiva de 3 meses para examen TOEFL. María logró una puntuación sobresaliente y fue aceptada en su universidad soñada.</p>
+                        <span class="portfolio-tag">Examen</span>
+                    </div>
+                </div>
+
+                <!-- Caso 2 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Carlos - Fluidez en Presentaciones</h3>
+                        <p>Carlos aumentó su confianza para presentar en inglés en su empresa multinacional. Ahora dirige reuniones con naturalidad.</p>
+                        <span class="portfolio-tag">Profesional</span>
+                    </div>
+                </div>
+
+                <!-- Caso 3 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Laura - Conversación Fluida</h3>
+                        <p>Después de 6 meses de clases, Laura puede mantener conversaciones profundas y sin nervios. ¡Viajó a EE.UU. sin preocupaciones!</p>
+                        <span class="portfolio-tag">Conversación</span>
+                    </div>
+                </div>
+
+                <!-- Caso 4 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Juan - Certificación Cambridge</h3>
+                        <p>Juan obtuvo su certificado C1 Cambridge después de un año de estudio constante. Ahora trabaja como traductor freelance.</p>
+                        <span class="portfolio-tag">Certificación</span>
+                    </div>
+                </div>
+
+                <!-- Caso 5 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Ana - Principiante a Intermedio</h3>
+                        <p>Ana comenzó sin conocimiento previo y en 8 meses alcanzó nivel intermedio. Ahora se siente segura en conversaciones cotidianas.</p>
+                        <span class="portfolio-tag">Principiante</span>
+                    </div>
+                </div>
+
+                <!-- Caso 6 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>David - Preparación Laboral</h3>
+                        <p>David se preparó para cambiar de trabajo con la ayuda de clases de inglés empresarial. Consiguió un puesto mejor remunerado.</p>
+                        <span class="portfolio-tag">Carrera</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN TESTIMONIOS -->
+    <section id="testimonios" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Lo que dicen mis estudiantes</h2>
+                <p>Testimonios reales de mis estudiantes satisfechos</p>
+            </div>
+            <div class="testimonials-grid">
+                <!-- Testimonio 1 -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"La mejor decisión que tomé fue tomar clases con ella. Mi inglés mejoró significativamente en pocos meses. ¡Altamente recomendada!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SP</div>
+                        <div>
+                            <h4>Sofía Pérez</h4>
+                            <p>Estudiante Nivel Intermedio</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 2 -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Tenía miedo de hablar inglés en público, pero con su paciencia y metodología ahora puedo presentar sin nervios. ¡Increíble!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JM</div>
+                        <div>
+                            <h4>Juan Mendoza</h4>
+                            <p>Profesional Empresarial</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 3 -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Las clases son muy dinámicas y personalizadas. Ella realmente se preocupa por que entiendas cada concepto. ¡Vale cada centavo!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LC</div>
+                        <div>
+                            <h4>Laura Carbajal</h4>
+                            <p>Estudiante Preparación TOEFL</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contáctame</h2>
+                <p>¿Listo para comenzar tu viaje al inglés? Déjame tus datos</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre completo</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="level">Nivel de inglés</label>
+                        <select id="level" name="level" required>
+                            <option value="">Selecciona tu nivel</option>
+                            <option value="beginner">Principiante</option>
+                            <option value="elementary">Elemental</option>
+                            <option value="intermediate">Intermedio</option>
+                            <option value="advanced">Avanzado</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">¿Qué te interesa?</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Cuéntame sobre tus objetivos..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg">Enviar Mensaje</button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>hola@miingles.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Teléfono</h4>
+                            <p>+34 600 123 456</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Ubicación</h4>
+                            <p>Online • Madrid, España</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Educadora de Inglés. Todos los derechos reservados.</p>
+                <div class="social-links">
+                    <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
